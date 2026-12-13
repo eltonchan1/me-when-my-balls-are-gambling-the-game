@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bg5sg1k5cd8i6"]
+
+[ext_resource type="Script" uid="uid://lw865vt8i2yw" path="res://bucket.gd" id="1_djo6n"]
+[ext_resource type="Texture2D" uid="uid://q5fvm6k2sws3" path="res://4.png" id="2_djo6n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_djo6n"]
+size = Vector2(56, 80)
+
+[node name="bucket1" type="Area2D" unique_id=1195316111]
+collision_mask = 2
+script = ExtResource("1_djo6n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1882895007]
+shape = SubResource("RectangleShape2D_djo6n")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1858001502]
+position = Vector2(-1.9073486e-06, 0)
+scale = Vector2(0.49999997, 0.99999994)
+texture = ExtResource("2_djo6n")
+
+[node name="Label" type="Label" parent="." unique_id=794153951]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = 36.0
+offset_right = 56.0
+offset_bottom = 84.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.5707964
+theme_override_colors/font_color = Color(0.11372549, 0.105882354, 0.25882354, 1)
+theme_override_font_sizes/font_size = 50
+text = "+10"
+horizontal_alignment = 1

@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://2mkaj4i653bj"]
+
+[ext_resource type="Texture2D" uid="uid://dcy7v3g120qj0" path="res://icon.svg" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://btl3m03k1sw2f" path="res://peg.tscn" id="2_1bvp3"]
+[ext_resource type="Script" uid="uid://dwjropcbqa041" path="res://ballpool.gd" id="3_lquwl"]
+[ext_resource type="Script" uid="uid://cjrh35pd1kxek" path="res://inputcontroller.gd" id="4_1bvp3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(32, 793.07007)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_272bh"]
+size = Vector2(31.5, 798.05554)
+
+[node name="main" type="Node2D" unique_id=1368706814]
+
+[node name="roundmanager" type="Node" parent="." unique_id=1500678780]
+
+[node name="board" type="Node2D" parent="." unique_id=1232357080]
+
+[node name="walls" type="StaticBody2D" parent="board" unique_id=781865419]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board/walls" unique_id=405267434]
+position = Vector2(248.00002, 240.00003)
+rotation = 0.7853982
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_7mycd")
+
+[node name="Sprite2D" type="Sprite2D" parent="board/walls/CollisionShape2D" unique_id=629170445]
+position = Vector2(-3.8146973e-05, -11.313713)
+scale = Vector2(0.2540919, 6.0323973)
+texture = ExtResource("1_h2yge")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="board/walls" unique_id=937886337]
+position = Vector2(906.1552, 242.15523)
+rotation = -0.7853982
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_272bh")
+
+[node name="Sprite2D" type="Sprite2D" parent="board/walls/CollisionShape2D2" unique_id=1634817484]
+position = Vector2(-1.5258789e-05, -7.2399025)
+scale = Vector2(0.24999976, 6.141323)
+texture = ExtResource("1_h2yge")
+
+[node name="pegs" type="Node2D" parent="board" unique_id=639564303]
+
+[node name="peg" parent="board/pegs" unique_id=1755342058 instance=ExtResource("2_1bvp3")]
+position = Vector2(448, 160)
+
+[node name="peg2" parent="board/pegs" unique_id=2000197985 instance=ExtResource("2_1bvp3")]
+position = Vector2(704, 160)
+
+[node name="peg3" parent="board/pegs" unique_id=16620302 instance=ExtResource("2_1bvp3")]
+position = Vector2(576, 160)
+
+[node name="peg4" parent="board/pegs" unique_id=1009392454 instance=ExtResource("2_1bvp3")]
+position = Vector2(512, 96)
+
+[node name="peg5" parent="board/pegs" unique_id=1296766037 instance=ExtResource("2_1bvp3")]
+position = Vector2(384, 224)
+
+[node name="peg6" parent="board/pegs" unique_id=799413903 instance=ExtResource("2_1bvp3")]
+position = Vector2(640, 96)
+
+[node name="peg7" parent="board/pegs" unique_id=748247101 instance=ExtResource("2_1bvp3")]
+position = Vector2(640, 224)
+
+[node name="peg8" parent="board/pegs" unique_id=156803743 instance=ExtResource("2_1bvp3")]
+position = Vector2(512, 224)
+
+[node name="peg9" parent="board/pegs" unique_id=214751749 instance=ExtResource("2_1bvp3")]
+position = Vector2(448, 288)
+
+[node name="peg10" parent="board/pegs" unique_id=608593067 instance=ExtResource("2_1bvp3")]
+position = Vector2(704, 288)
+
+[node name="peg11" parent="board/pegs" unique_id=208577274 instance=ExtResource("2_1bvp3")]
+position = Vector2(576, 288)
+
+[node name="peg12" parent="board/pegs" unique_id=954063086 instance=ExtResource("2_1bvp3")]
+position = Vector2(320, 288)
+
+[node name="peg13" parent="board/pegs" unique_id=648295774 instance=ExtResource("2_1bvp3")]
+position = Vector2(384, 352)
+
+[node name="peg14" parent="board/pegs" unique_id=853537752 instance=ExtResource("2_1bvp3")]
+position = Vector2(832, 288)
+
+[node name="peg15" parent="board/pegs" unique_id=811594537 instance=ExtResource("2_1bvp3")]
+position = Vector2(640, 352)
+
+[node name="peg16" parent="board/pegs" unique_id=304717950 instance=ExtResource("2_1bvp3")]
+position = Vector2(512, 352)
+
+[node name="peg17" parent="board/pegs" unique_id=1151109634 instance=ExtResource("2_1bvp3")]
+position = Vector2(320, 416)
+
+[node name="peg18" parent="board/pegs" unique_id=292666814 instance=ExtResource("2_1bvp3")]
+position = Vector2(576, 416)
+
+[node name="peg19" parent="board/pegs" unique_id=505987319 instance=ExtResource("2_1bvp3")]
+position = Vector2(448, 416)
+
+[node name="peg20" parent="board/pegs" unique_id=693006504 instance=ExtResource("2_1bvp3")]
+position = Vector2(192, 416)
+
+[node name="peg21" parent="board/pegs" unique_id=1350878864 instance=ExtResource("2_1bvp3")]
+position = Vector2(256, 480)
+
+[node name="peg22" parent="board/pegs" unique_id=674653425 instance=ExtResource("2_1bvp3")]
+position = Vector2(704, 416)
+
+[node name="peg23" parent="board/pegs" unique_id=864263242 instance=ExtResource("2_1bvp3")]
+position = Vector2(512, 480)
+
+[node name="peg24" parent="board/pegs" unique_id=1939790624 instance=ExtResource("2_1bvp3")]
+position = Vector2(384, 480)
+
+[node name="peg25" parent="board/pegs" unique_id=88170317 instance=ExtResource("2_1bvp3")]
+position = Vector2(320, 544)
+
+[node name="peg26" parent="board/pegs" unique_id=407225214 instance=ExtResource("2_1bvp3")]
+position = Vector2(576, 544)
+
+[node name="peg27" parent="board/pegs" unique_id=224199423 instance=ExtResource("2_1bvp3")]
+position = Vector2(448, 544)
+
+[node name="peg28" parent="board/pegs" unique_id=1806346279 instance=ExtResource("2_1bvp3")]
+position = Vector2(192, 544)
+
+[node name="peg29" parent="board/pegs" unique_id=443528749 instance=ExtResource("2_1bvp3")]
+position = Vector2(640, 480)
+
+[node name="peg30" parent="board/pegs" unique_id=574076013 instance=ExtResource("2_1bvp3")]
+position = Vector2(704, 544)
+
+[node name="peg31" parent="board/pegs" unique_id=1101373227 instance=ExtResource("2_1bvp3")]
+position = Vector2(768, 224)
+
+[node name="peg32" parent="board/pegs" unique_id=1596117083 instance=ExtResource("2_1bvp3")]
+position = Vector2(768, 480)
+
+[node name="peg33" parent="board/pegs" unique_id=1840117666 instance=ExtResource("2_1bvp3")]
+position = Vector2(256, 352)
+
+[node name="peg34" parent="board/pegs" unique_id=1588234882 instance=ExtResource("2_1bvp3")]
+position = Vector2(768, 352)
+
+[node name="peg35" parent="board/pegs" unique_id=1540119072 instance=ExtResource("2_1bvp3")]
+position = Vector2(768, 480)
+
+[node name="peg36" parent="board/pegs" unique_id=942049962 instance=ExtResource("2_1bvp3")]
+position = Vector2(64, 544)
+
+[node name="peg38" parent="board/pegs" unique_id=316591661 instance=ExtResource("2_1bvp3")]
+position = Vector2(1088, 544)
+
+[node name="peg39" parent="board/pegs" unique_id=1325674292 instance=ExtResource("2_1bvp3")]
+position = Vector2(1024, 480)
+
+[node name="peg40" parent="board/pegs" unique_id=678138598 instance=ExtResource("2_1bvp3")]
+position = Vector2(960, 544)
+
+[node name="peg41" parent="board/pegs" unique_id=978676673 instance=ExtResource("2_1bvp3")]
+position = Vector2(832, 544)
+
+[node name="peg42" parent="board/pegs" unique_id=1344167086 instance=ExtResource("2_1bvp3")]
+position = Vector2(128, 480)
+
+[node name="peg43" parent="board/pegs" unique_id=502143538 instance=ExtResource("2_1bvp3")]
+position = Vector2(960, 416)
+
+[node name="peg44" parent="board/pegs" unique_id=701889653 instance=ExtResource("2_1bvp3")]
+position = Vector2(896, 480)
+
+[node name="peg45" parent="board/pegs" unique_id=831017485 instance=ExtResource("2_1bvp3")]
+position = Vector2(896, 352)
+
+[node name="peg46" parent="board/pegs" unique_id=1019880764 instance=ExtResource("2_1bvp3")]
+position = Vector2(832, 416)
+
+[node name="buckets" type="Node2D" parent="board" unique_id=1859766554]
+
+[node name="drop" type="Marker2D" parent="board" unique_id=489693462]
+position = Vector2(576, 48)
+
+[node name="ballpool" type="Node2D" parent="." unique_id=1798807240]
+script = ExtResource("3_lquwl")
+
+[node name="inputcontroller" type="Node2D" parent="." unique_id=479131043]
+script = ExtResource("4_1bvp3")
+
+[node name="hud" type="CanvasLayer" parent="." unique_id=1792853843]

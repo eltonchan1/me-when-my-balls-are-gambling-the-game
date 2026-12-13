@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://cdlbdc0vdhkme"]
+
+[ext_resource type="Script" uid="uid://bd3y7ijq2idif" path="res://mainmenu.gd" id="1_3pujl"]
+[ext_resource type="Texture2D" uid="uid://dajjn3mjigdw7" path="res://bg.png" id="1_igs2m"]
+[ext_resource type="Texture2D" uid="uid://dxk31uxut6c6b" path="res://ball.png" id="2_3pujl"]
+[ext_resource type="Texture2D" uid="uid://dt63kcpk7pyqi" path="res://peg.png" id="3_7uvds"]
+[ext_resource type="Texture2D" uid="uid://dsk1jk1n3neyi" path="res://peg2.png" id="4_at6rn"]
+[ext_resource type="AudioStream" uid="uid://c6hmt427imx6l" path="res://53654806-1-main-menu-449847.mp3" id="6_7uvds"]
+
+[node name="mainmenu" type="Node2D" unique_id=881259991]
+script = ExtResource("1_3pujl")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1118916485]
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D" unique_id=2055691948]
+position = Vector2(576, 324)
+rotation = -3.1415925
+texture = ExtResource("1_igs2m")
+
+[node name="ColorRect" type="ColorRect" parent="Node2D" unique_id=1189505625]
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.5882353)
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="Node2D" unique_id=1285825924]
+position = Vector2(16.000004, 616)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Node2D" unique_id=1973569513]
+position = Vector2(128.00002, 568)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Node2D" unique_id=285095204]
+position = Vector2(-8.000002, 512)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D5" type="Sprite2D" parent="Node2D" unique_id=1295409772]
+position = Vector2(112, 456.00003)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D6" type="Sprite2D" parent="Node2D" unique_id=1515255759]
+position = Vector2(128.00002, 344)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D7" type="Sprite2D" parent="Node2D" unique_id=577327256]
+position = Vector2(272, 616)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D8" type="Sprite2D" parent="Node2D" unique_id=396329826]
+position = Vector2(0, 376.00003)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D9" type="Sprite2D" parent="Node2D" unique_id=56234674]
+position = Vector2(232, 496)
+scale = Vector2(1.875, 1.875)
+texture = ExtResource("2_3pujl")
+
+[node name="Sprite2D10" type="Sprite2D" parent="Node2D" unique_id=255454827]
+position = Vector2(1095.9999, 607.99994)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("3_7uvds")
+
+[node name="Sprite2D11" type="Sprite2D" parent="Node2D" unique_id=1847415835]
+position = Vector2(1032, 560.00006)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("4_at6rn")
+
+[node name="Sprite2D12" type="Sprite2D" parent="Node2D" unique_id=1293269637]
+position = Vector2(1136, 312.00003)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("3_7uvds")
+
+[node name="Sprite2D13" type="Sprite2D" parent="Node2D" unique_id=707348914]
+position = Vector2(1064.0001, 416)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("4_at6rn")
+
+[node name="Sprite2D14" type="Sprite2D" parent="Node2D" unique_id=1583214399]
+position = Vector2(1128, 480)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("3_7uvds")
+
+[node name="Sprite2D15" type="Sprite2D" parent="Node2D" unique_id=2052212919]
+position = Vector2(792, 592)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("4_at6rn")
+
+[node name="Sprite2D16" type="Sprite2D" parent="Node2D" unique_id=2079865256]
+position = Vector2(920, 592)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("3_7uvds")
+
+[node name="Sprite2D17" type="Sprite2D" parent="Node2D" unique_id=1133702806]
+position = Vector2(952, 464)
+scale = Vector2(2.6666667, 2.6666667)
+texture = ExtResource("4_at6rn")
+
+[node name="Label" type="Label" parent="." unique_id=1595317747]
+offset_left = 95.0
+offset_top = 64.0
+offset_right = 1058.0
+offset_bottom = 136.0
+theme_override_font_sizes/font_size = 75
+text = "me when my balls are gambling"
+
+[node name="Label2" type="Label" parent="." unique_id=92525244]
+offset_left = 944.0001
+offset_top = 152.00003
+offset_right = 1128.0002
+offset_bottom = 192.00003
+rotation = -0.17453292
+theme_override_font_sizes/font_size = 40
+text = "(the game)"
+
+[node name="Button" type="Button" parent="." unique_id=1505637683]
+offset_left = 448.0
+offset_top = 224.0
+offset_right = 704.0
+offset_bottom = 352.0
+theme_override_font_sizes/font_size = 75
+text = "play"
+
+[node name="Button2" type="Button" parent="." unique_id=563054272]
+offset_left = 448.0
+offset_top = 384.0
+offset_right = 704.0
+offset_bottom = 512.0
+theme_override_font_sizes/font_size = 75
+text = "quit"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2079856397]
+stream = ExtResource("6_7uvds")
+volume_db = -7.5

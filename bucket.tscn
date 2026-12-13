@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dvecggtokc83v"]
+
+[ext_resource type="Script" uid="uid://lw865vt8i2yw" path="res://bucket.gd" id="1_caem6"]
+[ext_resource type="Texture2D" uid="uid://comnxrohjehs2" path="res://0.png" id="2_hdxih"]
+[ext_resource type="Texture2D" uid="uid://dsiyyto2foko6" path="res://1.png" id="3_wlsrv"]
+[ext_resource type="Texture2D" uid="uid://gqfb84oqt81b" path="res://2.png" id="4_k837v"]
+[ext_resource type="Texture2D" uid="uid://cxbon8q3x4tb2" path="res://3.png" id="5_ycy6c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_caem6"]
+size = Vector2(112, 80)
+
+[node name="bucket" type="Area2D" unique_id=1802497113]
+collision_mask = 2
+script = ExtResource("1_caem6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=442163518]
+shape = SubResource("RectangleShape2D_caem6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1420597792]
+visible = false
+position = Vector2(-7.1525574e-07, 0)
+texture = ExtResource("2_hdxih")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=705536014]
+visible = false
+texture = ExtResource("3_wlsrv")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1996460153]
+visible = false
+texture = ExtResource("4_k837v")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1186966028]
+visible = false
+texture = ExtResource("5_ycy6c")
+
+[node name="Label" type="Label" parent="." unique_id=1920655749]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -44.5
+offset_top = -20.0
+offset_right = 44.5
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.11372549, 0.105882354, 0.25882354, 1)
+theme_override_font_sizes/font_size = 50
+text = "test"
+horizontal_alignment = 1
